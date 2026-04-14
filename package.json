@@ -1,0 +1,21 @@
+{
+  "name": "opencode-telegram-notify",
+  "version": "1.0.0",
+  "description": "OpenCode plugin that sends Telegram notifications when tasks complete, input is needed, or permissions are requested.",
+  "type": "module",
+  "main": "./index.js",
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "telegram",
+    "notifications"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/matisfogel/opencode-telegram-notify.git"
+  },
+  "peerDependencies": {
+    "@opencode-ai/plugin": ">=0.15.0"
+  }
+}
